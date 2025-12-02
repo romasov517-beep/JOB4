@@ -1,0 +1,285 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fafafa; /* Светлый фон для сайта */
+    }
+/* Общий контейнер */
+    .container {
+      width: 100%;
+      max-width: 1200px; /* Максимальная ширина */
+      margin: 0 auto; /* Центрирование */
+      padding: 0 20px; /* Отступы по бокам */
+    }
+ /* === Шапка (Header) === */
+    header {
+      background-color: #cca3a3;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky; /* Фиксация при прокрутке */
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between; /* Логотип слева, навигация справа */
+      align-items: center;
+      padding: 15px 0;
+    }
+ .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #2a9d8f; /* Цвет логотипа */
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px; /* Расстояние между пунктами меню */
+    }
+ nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e9c46a;
+    }
+/* === Секция "Герой" (Hero) === */
+    .hero {
+      background-color: #e9ecef; /* Резервный фон на случай проблем с изображением */
+      padding: 100px 0; /* Увеличим отступы для визуального эффекта */
+      text-align: center;
+      position: relative; /* Для фона */
+    }
+
+    .hero .section-bg {
+      opacity: 0.1; /* Сlightly more transparent for hero */
+    }
+ .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #264653;
+      position: relative; /* Поверх фона */
+      z-index: 2;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #555;
+      position: relative; /* Поверх фона */
+      z-index: 2;
+    }
+/* === Общие стили для секций === */
+    .section {
+      padding: 80px 0; /* Увеличим отступы */
+      position: relative; /* Для фона */
+    }
+ .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #264653;
+      position: relative; /* Поверх фона */
+      z-index: 2;
+    }
+
+    /* === Секция "Почему выбирают нас" (Преимущества) === */
+    .benefits {
+      display: flex;
+      flex-wrap: wrap; /* Перенос карточек при нехватке места */
+      justify-content: center; /* Центрирование карточек */
+      gap: 25px; /* Расстояние между карточками */
+      position: relative; /* Поверх фона */
+      z-index: 2;
+    }
+.benefit-card {
+      flex: 1; /* Растягиваем карточки */
+      min-width: 250px; /* Минимальная ширина карточки */
+      max-width: 350px; /* Максимальная ширина */
+      background-color: rgba(255, 255, 255, 0.85); /* Легкий фон карточки для читаемости */
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative; /* Для изображения внутр */
+       }
+
+    .benefit-card h3 {
+      color: #e9c46a;
+      margin-bottom: 10px;
+    }
+
+    .benefit-card img {
+      width: 100%;
+      max-width: 150px; /* Ограничиваем ширину изображения */
+      height: auto;
+      margin-bottom: 15px;
+      border-radius: 8px; /* Скругляем углы */
+      object-fit: cover; /* Обрезаем, чтобы заполнить */
+    }
+
+    /* === Секция "Меню" (Карточки блюд) === */
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap; /* Перенос карточек */
+      justify-content: center; /* Центрирование */
+      gap: 30px; /* Расстояние между карточками */
+      position: relative; /* Поверх фона */
+      z-index: 2;
+    }
+    .menu-card {
+      flex: 1; /* Растягиваем карточки */
+      min-width: 280px; /* Минимальная ширина */
+      max-width: 350px; /* Максимальная ширина */
+      background-color: rgba(255, 255, 255, 0.9); /* Легкий фон карточки для читаемости */
+      border-radius: 10px;
+      overflow: hidden; /* Обрезаем контент по границе */
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      display: flex;
+      flex-direction: column;
+      position: relative; /* Для изображения внутри */
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px); /* Лёгкий подъём при наведении */
+    }
+.menu-card h3 {
+      background-color: #264653;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 200px; /* Фиксированная высота для изображений блюд */
+      object-fit: cover; /* Обрезаем, чтобы заполнить */
+    }
+ .menu-card p {
+      padding: 20px;
+      color: #555;
+      text-align: center;
+      flex-grow: 1; /* Растягиваем содержимое внутри карточки */
+    }
+
+    /* === Подвал (Footer) === */
+    footer {
+      background-color: #264653;
+      color: #fff;
+      text-align: center;
+      padding: 30px 0;
+      position: relative; /* Для фона */
+      z-index: 2;
+    }
+ footer p {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #e9c46a;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+      /* === Адаптивность (медиа-запросы) === */
+
+    /* --- Для планшетов --- */
+    @media (max-width: 1024px) {
+      .section-title {
+        font-size: 1.8rem;
+      }
+      .benefit-card,
+      .menu-card {
+        max-width: 45%; /* 2 карточки в ряд на планшете */
+      }
+    }
+
+    /* --- Для мобильных устройств --- */
+    @media (max-width: 768px) {
+      .header-content {
+        flex-direction: column; /* Столбиком: логотип, затем навигация */
+        gap: 15px;
+      }
+nav ul {
+        flex-wrap: wrap; /* Перенос пунктов меню */
+        justify-content: center; /* Центрирование при переносе */
+        gap: 15px;
+      }
+hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .section {
+        padding: 60px 0; /* Уменьшим отступы */
+      }
+
+      .section-title {
+        font-size: 1.6rem;
+      }
+.benefit-card,
+      .menu-card {
+        min-width: 100%; /* Карточки на всю ширину */
+        max-width: 100%;
+      }
+
+      .benefits,
+      .menu-items {
+        gap: 20px; /* Меньше отступ между карточками */
+      }
+      benefit-card img {
+        max-width: 120px; /* Уменьшаем изображение в карточке */
+      }
+
+      .menu-card img {
+        height: 180px; /* Уменьшаем высоту изображения блюда */
+      }
+    }
+    /* --- Для очень маленьких экранов --- */
+    @media (max-width: 480px) {
+      .logo {
+        font-size: 1.5rem;
+      }
+
+      .hero h1 {
+        font-size: 1.7rem;
+      }
+
+      .hero {
+        padding: 70px 0;
+      }
+
+      nav a {
+        font-size: 0.9rem;
+      }
+
+      .benefit-card img {
+        max-width: 100px; /* Ещё меньше на очень маленьких экранах */
+      }
+
+      .menu-card img {
+        height: 150px; /* Ещё меньше высота изображения */
+      }
+    }
